@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.env
+data/uploads/*
+data/results/*
+data/logs/*
+!data/*/.gitkeep
+models/*.pt
+!models/.gitkeep
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
